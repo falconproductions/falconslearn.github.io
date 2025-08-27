@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unorthodox Ways to Improve English Listening Skills</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .gradient-card {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+        }
+        
+        .gradient-green {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+        }
+        
+        .gradient-purple {
+            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+        }
+        
+        .gradient-orange {
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+        }
+        
+        .hover-lift {
+            transition: all 0.3s ease;
+        }
+        
+        .hover-lift:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        
+        .progress-bar {
+            width: 0%;
+            transition: width 0.5s ease;
+        }
+        
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 0.6s ease forwards;
+        }
+        
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .pulse-animation {
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.7; }
+        }
+        
+        .interactive-button {
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            transition: all 0.3s ease;
+        }
+        
+        .interactive-button:hover {
+            background: linear-gradient(45deg, #764ba2, #667eea);
+            transform: scale(1.05);
+        }
+        
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .bounce-in {
+            animation: bounceIn 0.6s ease;
+        }
+        
+        @keyframes bounceIn {
+            0% { transform: scale(0.3); opacity: 0; }
+            50% { transform: scale(1.1); opacity: 0.8; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+        
+        .typewriter {
+            overflow: hidden;
+            border-right: 2px solid #667eea;
+            white-space: nowrap;
+            animation: typing 3s steps(40, end), blink-caret 0.75s step-end infinite;
+        }
+        
+        @keyframes typing {
+            from { width: 0; }
+            to { width: 100%; }
+        }
+        
+        @keyframes blink-caret {
+            from, to { border-color: transparent; }
+            50% { border-color: #667eea; }
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white shadow-lg z-50 transition-all duration-300">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <div class="text-xl font-bold text-gray-800">
+                    <i class="fas fa-headphones mr-2 text-blue-600"></i>
+                    English Listening Master
+                </div>
+                <div class="hidden md:flex space-x-6">
+                    <a href="#home" class="text-gray-600 hover:text-blue-600 transition">Home</a>
+                    <a href="#activities" class="text-gray-600 hover:text-blue-600 transition">Activities</a>
+                    <a href="#reflection" class="text-gray-600 hover:text-blue-600 transition">Reflection</a>
+                </div>
+                <div class="bg-blue-100 px-4 py-2 rounded-full">
+                    <span class="text-blue-800 text-sm font-medium">Progress: <span id="overall-progress">0</span>%</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="gradient-bg min-h-screen flex items-center justify-center text-white relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-20 left-20 w-64 h-64 bg-white rounded-full mix-blend-multiply filter blur-xl animate-pulse"></div>
+            <div class="absolute top-40 right-20 w-72 h-72 bg-yellow-300 rounded-full mix-blend-multiply filter blur-xl animate-pulse animation-delay-2000"></div>
+            <div class="absolute bottom-20 left-1/2 w-80 h-80 bg-pink-300 rounded-full mix-blend-multiply filter blur-xl animate-pulse animation-delay-4000"></div>
+        </div>
+        
+        <div class="text-center z-10 max-w-4xl mx-auto px-6">
+            <div class="fade-in">
+                <h1 class="text-5xl md:text-7xl font-bold mb-6">
+                    Unorthodox Ways to Improve
+                    <span class="block text-yellow-300">English Listening Skills</span>
+                </h1>
+            </div>
+            <div class="fade-in" style="animation-delay: 0.3s;">
+                <p class="text-xl md:text-2xl mb-8 opacity-90">
+                    Today, we'll try new methods to boost listening, speaking, and memory!
+                </p>
+            </div>
+            <div class="fade-in" style="animation-delay: 0.6s;">
+                <button onclick="startJourney()" class="interactive-button text-white px-8 py-4 rounded-full text-lg font-semibold shadow-2xl">
+                    <i class="fas fa-play mr-2"></i>
+                    Start Your Learning Journey
+                </button>
+            </div>
+        </div>
+        
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 text-white animate-bounce">
+            <i class="fas fa-chevron-down text-2xl"></i>
+        </div>
+    </section>
+
+    <!-- Progress Indicator -->
+    <div class="fixed top-20 left-0 w-full h-1 bg-gray-200 z-40">
+        <div id="scroll-progress" class="progress-bar h-full bg-gradient-to-r from-blue-500 to-purple-600"></div>
+    </div>
+
+    <!-- Activities Section -->
+    <section id="activities" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Interactive Learning Activities</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Discover innovative techniques that will transform your English listening abilities
+                </p>
+            </div>
+
+            <!-- Activity 1: Self-Diagnosis -->
+            <div class="mb-16 fade-in">
+                <div class="bg-white rounded-3xl shadow-2xl p-8 hover-lift">
+                    <div class="flex items-center mb-6">
+                        <div class="gradient-card w-16 h-16 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-user-md text-white text-2xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-3xl font-bold text-gray-800">Activity 1: Self-Diagnosis</h3>
+                            <p class="text-gray-600">Assess and improve your listening comprehension</p>
+                        </div>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div>
+                            <h4 class="text-xl font-semibold mb-4 text-gray-700">Steps to Follow:</h4>
+                            <div class="space-y-4">
+                                <div class="flex items-center p-4 bg-blue-50 rounded-lg">
+                                    <span class="w-8 h-8 bg-blue-500 text-white rounded-full flex items-center justify-center mr-4 text-sm font-bold">1</span>
+                                    <span>Listen to audio without subtitles</span>
+                                </div>
+                                <div class="flex items-center p-4 bg-green-50 rounded-lg">
+                                    <span class="w-8 h-8 bg-green-500 text-white rounded-full flex items-center justify-center mr-4 text-sm font-bold">2</span>
+                                    <span>Write down words/phrases you catch</span>
+                                </div>
+                                <div class="flex items-center p-4 bg-purple-50 rounded-lg">
+                                    <span class="w-8 h-8 bg-purple-500 text-white rounded-full flex items-center justify-center mr-4 text-sm font-bold">3</span>
+                                    <span>Watch again with subtitles</span>
+                                </div>
+                                <div class="flex items-center p-4 bg-orange-50 rounded-lg">
+                                    <span class="w-8 h-8 bg-orange-500 text-white rounded-full flex items-center justify-center mr-4 text-sm font-bold">4</span>
+                                    <span>Speak aloud the corrected sentences</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="glass-effect rounded-2xl p-6">
+                            <h4 class="text-xl font-semibold mb-4 text-gray-700">Interactive Practice</h4>
+                            <div class="bg-gray-100 p-6 rounded-lg mb-4">
+                                <div class="flex items-center justify-center mb-4">
+                                    <div class="w-20 h-20 bg-blue-500 rounded-full flex items-center justify-center">
+                                        <i class="fas fa-play text-white text-2xl cursor-pointer" onclick="simulateAudio(1)"></i>
+                                    </div>
+                                </div>
+                                <p class="text-center text-gray-600 mb-4">Click play to start audio simulation</p>
+                                <div id="audio-text-1" class="hidden">
+                                    <p class="italic text-gray-700">"The weather forecast predicts heavy rainfall tomorrow afternoon."</p>
+                                </div>
+                            </div>
+                            <textarea id="user-input-1" placeholder="Write what you heard..." class="w-full p-3 border rounded-lg mb-4"></textarea>
+                            <button onclick="checkAnswer(1)" class="interactive-button text-white px-6 py-2 rounded-lg w-full">
+                                Check Answer
+                            </button>
+                            <div id="result-1" class="mt-4 hidden"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Activity 2: Roleplay Practice -->
+            <div class="mb-16 fade-in">
+                <div class="bg-white rounded-3xl shadow-2xl p-8 hover-lift">
+                    <div class="flex items-center mb-6">
+                        <div class="gradient-green w-16 h-16 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-theater-masks text-white text-2xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-3xl font-bold text-gray-800">Activity 2: Roleplay Practice</h3>
+                            <p class="text-gray-600">Interactive dialogue practice scenarios</p>
+                        </div>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div>
+                            <h4 class="text-xl font-semibold mb-4 text-gray-700">Sample Scenarios:</h4>
+                            <div class="space-y-4">
+                                <div class="bg-gradient-to-r from-blue-100 to-blue-200 p-4 rounded-lg cursor-pointer hover:shadow-lg transition" onclick="selectScenario('coffee')">
+                                    <h5 class="font-semibold text-blue-800">☕ Ordering Coffee</h5>
+                                    <p class="text-blue-600 text-sm">Practice cafe conversations</p>
+                                </div>
+                                <div class="bg-gradient-to-r from-green-100 to-green-200 p-4 rounded-lg cursor-pointer hover:shadow-lg transition" onclick="selectScenario('directions')">
+                                    <h5 class="font-semibold text-green-800">🗺️ Asking Directions</h5>
+                                    <p class="text-green-600 text-sm">Navigate conversations</p>
+                                </div>
+                                <div class="bg-gradient-to-r from-purple-100 to-purple-200 p-4 rounded-lg cursor-pointer hover:shadow-lg transition" onclick="selectScenario('shopping')">
+                                    <h5 class="font-semibold text-purple-800">🛍️ Shopping</h5>
+                                    <p class="text-purple-600 text-sm">Retail conversations</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div id="roleplay-area" class="glass-effect rounded-2xl p-6">
+                            <h4 class="text-xl font-semibold mb-4 text-gray-700">Select a scenario to begin</h4>
+                            <div class="text-center text-gray-500">
+                                <i class="fas fa-arrow-left text-4xl mb-4"></i>
+                                <p>Choose a scenario from the left to start practicing!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Activity 3: Linguistic Tools -->
+            <div class="mb-16 fade-in">
+                <div class="bg-white rounded-3xl shadow-2xl p-8 hover-lift">
+                    <div class="flex items-center mb-6">
+                        <div class="gradient-purple w-16 h-16 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-tools text-white text-2xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-3xl font-bold text-gray-800">Activity 3: Linguistic Tools</h3>
+                            <p class="text-gray-600">Master sound discrimination and intonation</p>
+                        </div>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <!-- Minimal Pairs -->
+                        <div class="bg-gradient-to-br from-pink-50 to-purple-50 p-6 rounded-2xl">
+                            <h4 class="text-xl font-semibold mb-4 text-gray-800">
+                                <i class="fas fa-headphones mr-2 text-pink-600"></i>
+                                Minimal Pairs Practice
+                            </h4>
+                            <p class="text-gray-600 mb-4">Sharpen your sound discrimination skills</p>
+                            
+                            <div class="space-y-3">
+                                <div class="minimal-pair-item bg-white p-4 rounded-lg shadow-sm cursor-pointer hover:shadow-md transition" onclick="playMinimalPair('ship-sheep')">
+                                    <div class="flex justify-between items-center">
+                                        <span class="font-medium">Ship 🚢 vs Sheep 🐑</span>
+                                        <i class="fas fa-play text-pink-600"></i>
+                                    </div>
+                                </div>
+                                <div class="minimal-pair-item bg-white p-4 rounded-lg shadow-sm cursor-pointer hover:shadow-md transition" onclick="playMinimalPair('bit-beat')">
+                                    <div class="flex justify-between items-center">
+                                        <span class="font-medium">Bit vs Beat</span>
+                                        <i class="fas fa-play text-pink-600"></i>
+                                    </div>
+                                </div>
+                                <div class="minimal-pair-item bg-white p-4 rounded-lg shadow-sm cursor-pointer hover:shadow-md transition" onclick="playMinimalPair('think-sink')">
+                                    <div class="flex justify-between items-center">
+                                        <span class="font-medium">Think 🤔 vs Sink</span>
+                                        <i class="fas fa-play text-pink-600"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div id="minimal-pair-feedback" class="mt-4 hidden p-3 bg-green-100 text-green-800 rounded-lg">
+                                Great! You're improving your sound discrimination.
+                            </div>
+                        </div>
+                        
+                        <!-- Prosody Practice -->
+                        <div class="bg-gradient-to-br from-blue-50 to-indigo-50 p-6 rounded-2xl">
+                            <h4 class="text-xl font-semibold mb-4 text-gray-800">
+                                <i class="fas fa-wave-square mr-2 text-blue-600"></i>
+                                Prosody Practice
+                            </h4>
+                            <p class="text-gray-600 mb-4">Stress and intonation change meaning</p>
+                            
+                            <div class="space-y-4">
+                                <div class="prosody-example bg-white p-4 rounded-lg shadow-sm">
+                                    <p class="font-medium mb-2">Example: "I didn't say he stole the money"</p>
+                                    <div class="space-y-2">
+                                        <button class="text-left w-full p-2 bg-blue-50 rounded hover:bg-blue-100 transition" onclick="playProsody('I')">
+                                            <strong>I</strong> didn't say... (Someone else said it)
+                                        </button>
+                                        <button class="text-left w-full p-2 bg-blue-50 rounded hover:bg-blue-100 transition" onclick="playProsody('didn\'t')">
+                                            I <strong>didn't</strong> say... (I absolutely did not)
+                                        </button>
+                                        <button class="text-left w-full p-2 bg-blue-50 rounded hover:bg-blue-100 transition" onclick="playProsody('he')">
+                                            I didn't say <strong>he</strong>... (Someone else did)
+                                        </button>
+                                    </div>
+                                </div>
+                                
+                                <div id="prosody-feedback" class="hidden p-3 bg-indigo-100 text-indigo-800 rounded-lg">
+                                    Excellent! Notice how emphasis changes the entire meaning.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Activity 4: Kinesthetic Encoding -->
+            <div class="mb-16 fade-in">
+                <div class="bg-white rounded-3xl shadow-2xl p-8 hover-lift">
+                    <div class="flex items-center mb-6">
+                        <div class="gradient-orange w-16 h-16 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-running text-white text-2xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-3xl font-bold text-gray-800">Activity 4: Kinesthetic Encoding</h3>
+                            <p class="text-gray-600">Movement + Listen + Speak = Stronger memory trace</p>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-gradient-to-br from-orange-50 to-yellow-50 p-6 rounded-2xl">
+                        <div class="grid md:grid-cols-2 gap-8">
+                            <div>
+                                <h4 class="text-xl font-semibold mb-4 text-gray-800">How It Works</h4>
+                                <div class="space-y-3">
+                                    <div class="flex items-center p-3 bg-white rounded-lg shadow-sm">
+                                        <span class="w-10 h-10 bg-orange-500 text-white rounded-full flex items-center justify-center mr-3 text-sm">🏃</span>
+                                        <span>Choose a physical movement</span>
+                                    </div>
+                                    <div class="flex items-center p-3 bg-white rounded-lg shadow-sm">
+                                        <span class="w-10 h-10 bg-orange-500 text-white rounded-full flex items-center justify-center mr-3 text-sm">👂</span>
+                                        <span>Listen to the word/phrase</span>
+                                    </div>
+                                    <div class="flex items-center p-3 bg-white rounded-lg shadow-sm">
+                                        <span class="w-10 h-10 bg-orange-500 text-white rounded-full flex items-center justify-center mr-3 text-sm">🗣️</span>
+                                        <span>Speak while moving</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <h4 class="text-xl font-semibold mb-4 text-gray-800">Try It Now!</h4>
+                                <div class="space-y-3">
+                                    <div class="kinesthetic-word bg-white p-4 rounded-lg shadow-sm cursor-pointer hover:shadow-md transition" onclick="practiceKinesthetic('hello')">
+                                        <div class="flex items-center justify-between">
+                                            <div class="flex items-center">
+                                                <span class="text-2xl mr-3">👋</span>
+                                                <span class="font-medium">"Hello" - Wave gesture</span>
+                                            </div>
+                                            <i class="fas fa-play text-orange-600"></i>
+                                        </div>
+                                    </div>
+                                    <div class="kinesthetic-word bg-white p-4 rounded-lg shadow-sm cursor-pointer hover:shadow-md transition" onclick="practiceKinesthetic('thank-you')">
+                                        <div class="flex items-center justify-between">
+                                            <div class="flex items-center">
+                                                <span class="text-2xl mr-3">🙏</span>
+                                                <span class="font-medium">"Thank you" - Hands together</span>
+                                            </div>
+                                            <i class="fas fa-play text-orange-600"></i>
+                                        </div>
+                                    </div>
+                                    <div class="kinesthetic-word bg-white p-4 rounded-lg shadow-sm cursor-pointer hover:shadow-md transition" onclick="practiceKinesthetic('goodbye')">
+                                        <div class="flex items-center justify-between">
+                                            <div class="flex items-center">
+                                                <span class="text-2xl mr-3">👋</span>
+                                                <span class="font-medium">"Goodbye" - Farewell wave</span>
+                                            </div>
+                                            <i class="fas fa-play text-orange-600"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div id="kinesthetic-feedback" class="mt-4 hidden p-3 bg-yellow-100 text-yellow-800 rounded-lg">
+                                    Perfect! Your brain is creating stronger memory connections.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final Reflection Section -->
+    <section id="reflection" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Final Reflection</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Take a moment to reflect on your learning journey
+                </p>
+            </div>
+            
+            <div class="max-w-4xl mx-auto">
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="bg-gradient-to-br from-blue-50 to-indigo-100 p-8 rounded-3xl shadow-xl">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-6">
+                            <i class="fas fa-lightbulb text-yellow-500 mr-2"></i>
+                            Which method helped you the most?
+                        </h3>
+                        
+                        <div class="space-y-3">
+                            <label class="flex items-center p-4 bg-white rounded-lg cursor-pointer hover:shadow-md transition">
+                                <input type="radio" name="helpful-method" value="self-diagnosis" class="mr-3">
+                                <span>Self-Diagnosis - Audio without subtitles</span>
+                            </label>
+                            <label class="flex items-center p-4 bg-white rounded-lg cursor-pointer hover:shadow-md transition">
+                                <input type="radio" name="helpful-method" value="roleplay" class="mr-3">
+                                <span>Roleplay Practice - Interactive dialogues</span>
+                            </label>
+                            <label class="flex items-center p-4 bg-white rounded-lg cursor-pointer hover:shadow-md transition">
+                                <input type="radio" name="helpful-method" value="linguistic" class="mr-3">
+                                <span>Linguistic Tools - Minimal pairs & prosody</span>
+                            </label>
+                            <label class="flex items-center p-4 bg-white rounded-lg cursor-pointer hover:shadow-md transition">
+                                <input type="radio" name="helpful-method" value="kinesthetic" class="mr-3">
+                                <span>Kinesthetic Encoding - Movement-based learning</span>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-gradient-to-br from-green-50 to-emerald-100 p-8 rounded-3xl shadow-xl">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-6">
+                            <i class="fas fa-target text-green-500 mr-2"></i>
+                            Which technique will you keep using?
+                        </h3>
+                        
+                        <div class="space-y-3">
+                            <label class="flex items-center p-4 bg-white rounded-lg cursor-pointer hover:shadow-md transition">
+                                <input type="checkbox" name="continue-method" value="daily-audio" class="mr-3">
+                                <span>Daily audio practice without subtitles</span>
+                            </label>
+                            <label class="flex items-center p-4 bg-white rounded-lg cursor-pointer hover:shadow-md transition">
+                                <input type="checkbox" name="continue-method" value="roleplay-partner" class="mr-3">
+                                <span>Regular roleplay with a partner</span>
+                            </label>
+                            <label class="flex items-center p-4 bg-white rounded-lg cursor-pointer hover:shadow-md transition">
+                                <input type="checkbox" name="continue-method" value="minimal-pairs" class="mr-3">
+                                <span>Minimal pairs discrimination practice</span>
+                            </label>
+                            <label class="flex items-center p-4 bg-white rounded-lg cursor-pointer hover:shadow-md transition">
+                                <input type="checkbox" name="continue-method" value="movement-learning" class="mr-3">
+                                <span>Movement-based vocabulary learning</span>
+                            </label>
+                        </div>
+                        
+                        <textarea placeholder="Additional thoughts or goals..." class="w-full mt-4 p-4 border border-gray-200 rounded-lg resize-none h-24 focus:outline-none focus:ring-2 focus:ring-green-500"></textarea>
+                    </div>
+                </div>
+                
+                <div class="text-center mt-12">
+                    <button onclick="submitReflection()" class="interactive-button text-white px-12 py-4 rounded-full text-lg font-semibold shadow-2xl">
+                        <i class="fas fa-check-circle mr-2"></i>
+                        Complete Your Journey
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Modal -->
+    <div id="success-modal" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden flex items-center justify-center">
+        <div class="bg-white rounded-3xl p-8 max-w-md mx-4 text-center bounce-in">
+            <div class="w-20 h-20 bg-green-500 rounded-full flex items-center justify-center mx-auto mb-6">
+                <i class="fas fa-trophy text-white text-3xl"></i>
+            </div>
+            <h3 class="text-2xl font-bold text-gray-800 mb-4">Congratulations!</h3>
+            <p class="text-gray-600 mb-6">You've completed all the unorthodox listening activities. Keep practicing these techniques to master English listening skills!</p>
+            <button onclick="closeModal()" class="interactive-button text-white px-6 py-3 rounded-lg">
+                Continue Learning
+            </button>
+        </div>
+    </div>
+
+    <script>
+        let completedActivities = 0;
+        const totalActivities = 4;
+        
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+        
+        // Progress tracking
+        function updateProgress() {
+            const progress = (completedActivities / totalActivities) * 100;
+            document.getElementById('overall-progress').textContent = Math.round(progress);
+        }
+        
+        // Scroll progress indicator
+        window.addEventListener('scroll', () => {
+            const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrolled = (winScroll / height) * 100;
+            document.getElementById('scroll-progress').style.width = scrolled + '%';
+        });
+        
+        // Animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.animationDelay = '0s';
+                    entry.target.classList.add('fade-in');
+                }
+            });
+        }, observerOptions);
+        
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+        
+        // Start journey button
+        function startJourney() {
+            document.querySelector('#activities').scrollIntoView({ behavior: 'smooth' });
+        }
+        
+        // Activity 1: Self-Diagnosis
+        function simulateAudio(activityNum) {
+            const audioText = document.getElementById(`audio-text-${activityNum}`);
+            audioText.classList.remove('hidden');
+            
+            // Simulate audio playback
+            const playButton = event.target;
+            playButton.classList.remove('fa-play');
+            playButton.classList.add('fa-pause');
+            
+            setTimeout(() => {
+                playButton.classList.remove('fa-pause');
+                playButton.classList.add('fa-play');
+            }, 3000);
+        }
+        
+        function checkAnswer(activityNum) {
+            const userInput = document.getElementById(`user-input-${activityNum}`).value;
+            const result = document.getElementById(`result-${activityNum}`);
+            const correctAnswer = "The weather forecast predicts heavy rainfall tomorrow afternoon.";
+            
+            if (userInput.trim() === '') {
+                result.innerHTML = '<div class="bg-yellow-100 text-yellow-800 p-3 rounded-lg">Please write what you heard first!</div>';
+                result.classList.remove('hidden');
+                return;
+            }
+            
+            const similarity = calculateSimilarity(userInput.toLowerCase(), correctAnswer.toLowerCase());
+            
+            if (similarity > 0.7) {
+                result.innerHTML = '<div class="bg-green-100 text-green-800 p-3 rounded-lg"><i class="fas fa-check-circle mr-2"></i>Excellent! Your listening skills are improving!</div>';
+                if (completedActivities < 1) {
+                    completedActivities = 1;
+                    updateProgress();
+                }
+            } else if (similarity > 0.4) {
+                result.innerHTML = '<div class="bg-blue-100 text-blue-800 p-3 rounded-lg"><i class="fas fa-info-circle mr-2"></i>Good effort! Try listening again and focus on each word.</div>';
+            } else {
+                result.innerHTML = '<div class="bg-red-100 text-red-800 p-3 rounded-lg"><i class="fas fa-times-circle mr-2"></i>Keep practicing! The correct answer was: "' + correctAnswer + '"</div>';
+            }
+            
+            result.classList.remove('hidden');
+        }
+        
+        function calculateSimilarity(str1, str2) {
+            const longer = str1.length > str2.length ? str1 : str2;
+            const shorter = str1.length > str2.length ? str2 : str1;
+            const editDistance = getEditDistance(longer, shorter);
+            return (longer.length - editDistance) / longer.length;
+        }
+        
+        function getEditDistance(str1, str2) {
+            const matrix = [];
+            for (let i = 0; i <= str2.length; i++) {
+                matrix[i] = [i];
+            }
+            for (let j = 0; j <= str1.length; j++) {
+                matrix[0][j] = j;
+            }
+            for (let i = 1; i <= str2.length; i++) {
+                for (let j = 1; j <= str1.length; j++) {
+                    if (str2.charAt(i - 1) === str1.charAt(j - 1)) {
+                        matrix[i][j] = matrix[i - 1][j - 1];
+                    } else {
+                        matrix[i][j] = Math.min(
+                            matrix[i - 1][j - 1] + 1,
+                            matrix[i][j - 1] + 1,
+                            matrix[i - 1][j] + 1
+                        );
+                    }
+                }
+            }
+            return matrix[str2.length][str1.length];
+        }
+        
+        // Activity 2: Roleplay Practice
+        function selectScenario(type) {
+            const area = document.getElementById('roleplay-area');
+            let content = '';
+            
+            switch(type) {
+                case 'coffee':
+                    content = `
+                        <h4 class="text-xl font-semibold mb-4 text-gray-700">☕ Coffee Shop Roleplay</h4>
+                        <div class="space-y-4">
+                            <div class="bg-blue-50 p-4 rounded-lg">
+                                <strong>Customer:</strong> "Hi, I'd like to order a coffee, please."
+                            </div>
+                            <div class="bg-green-50 p-4 rounded-lg">
+                                <strong>Barista:</strong> "Of course! What size would you like?"
+                            </div>
+                            <div class="bg-blue-50 p-4 rounded-lg">
+                                <strong>Customer:</strong> "A medium latte with oat milk, please."
+                            </div>
+                            <div class="bg-green-50 p-4 rounded-lg">
+                                <strong>Barista:</strong> "Coming right up! That'll be $4.50."
+                            </div>
+                        </div>
+                        <button onclick="completeRoleplay()" class="interactive-button text-white px-6 py-2 rounded-lg mt-4 w-full">
+                            Practice Complete!
+                        </button>
+                    `;
+                    break;
+                case 'directions':
+                    content = `
+                        <h4 class="text-xl font-semibold mb-4 text-gray-700">🗺️ Asking Directions Roleplay</h4>
+                        <div class="space-y-4">
+                            <div class="bg-purple-50 p-4 rounded-lg">
+                                <strong>Tourist:</strong> "Excuse me, how do I get to the train station?"
+                            </div>
+                            <div class="bg-orange-50 p-4 rounded-lg">
+                                <strong>Local:</strong> "Go straight for two blocks, then turn left."
+                            </div>
+                            <div class="bg-purple-50 p-4 rounded-lg">
+                                <strong>Tourist:</strong> "Is it walking distance?"
+                            </div>
+                            <div class="bg-orange-50 p-4 rounded-lg">
+                                <strong>Local:</strong> "Yes, about 10 minutes on foot."
+                            </div>
+                        </div>
+                        <button onclick="completeRoleplay()" class="interactive-button text-white px-6 py-2 rounded-lg mt-4 w-full">
+                            Practice Complete!
+                        </button>
+                    `;
+                    break;
+                case 'shopping':
+                    content = `
+                        <h4 class="text-xl font-semibold mb-4 text-gray-700">🛍️ Shopping Roleplay</h4>
+                        <div class="space-y-4">
+                            <div class="bg-pink-50 p-4 rounded-lg">
+                                <strong>Customer:</strong> "Do you have this shirt in size medium?"
+                            </div>
+                            <div class="bg-yellow-50 p-4 rounded-lg">
+                                <strong>Sales Associate:</strong> "Let me check for you. What color?"
+                            </div>
+                            <div class="bg-pink-50 p-4 rounded-lg">
+                                <strong>Customer:</strong> "Blue or black, please."
+                            </div>
+                            <div class="bg-yellow-50 p-4 rounded-lg">
+                                <strong>Sales Associate:</strong> "I have both! Here they are."
+                            </div>
+                        </div>
+                        <button onclick="completeRoleplay()" class="interactive-button text-white px-6 py-2 rounded-lg mt-4 w-full">
+                            Practice Complete!
+                        </button>
+                    `;
+                    break;
+            }
+            
+            area.innerHTML = content;
+        }
+        
+        function completeRoleplay() {
+            if (completedActivities < 2) {
+                completedActivities = 2;
+                updateProgress();
+            }
+            
+            const area = document.getElementById('roleplay-area');
+            area.innerHTML = `
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-green-500 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-check text-white text-2xl"></i>
+                    </div>
+                    <h4 class="text-xl font-semibold text-green-800">Great Job!</h4>
+                    <p class="text-green-600">You've completed the roleplay practice!</p>
+                </div>
+            `;
+        }
+        
+        // Activity 3: Linguistic Tools
+        function playMinimalPair(pair) {
+            const feedback = document.getElementById('minimal-pair-feedback');
+            feedback.classList.remove('hidden');
+            
+            if (completedActivities < 3) {
+                completedActivities = 3;
+                updateProgress();
+            }
+            
+            setTimeout(() => {
+                feedback.classList.add('hidden');
+            }, 3000);
+        }
+        
+        function playProsody(emphasis) {
+            const feedback = document.getElementById('prosody-feedback');
+            feedback.classList.remove('hidden');
+            
+            setTimeout(() => {
+                feedback.classList.add('hidden');
+            }, 3000);
+        }
+        
+        // Activity 4: Kinesthetic Encoding
+        function practiceKinesthetic(word) {
+            const feedback = document.getElementById('kinesthetic-feedback');
+            feedback.classList.remove('hidden');
+            
+            if (completedActivities < 4) {
+                completedActivities = 4;
+                updateProgress();
+            }
+            
+            // Add shake animation to simulate movement
+            event.currentTarget.style.animation = 'shake 0.5s ease-in-out';
+            
+            setTimeout(() => {
+                event.currentTarget.style.animation = '';
+                feedback.classList.add('hidden');
+            }, 2000);
+        }
+        
+        // Final Reflection
+        function submitReflection() {
+            const helpfulMethod = document.querySelector('input[name="helpful-method"]:checked');
+            const continueMethods = document.querySelectorAll('input[name="continue-method"]:checked');
+            
+            if (!helpfulMethod) {
+                alert('Please select which method helped you the most.');
+                return;
+            }
+            
+            if (continueMethods.length === 0) {
+                alert('Please select at least one technique you plan to continue using.');
+                return;
+            }
+            
+            // Show success modal
+            document.getElementById('success-modal').classList.remove('hidden');
+        }
+        
+        function closeModal() {
+            document.getElementById('success-modal').classList.add('hidden');
+        }
+        
+        // Add shake animation keyframes
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes shake {
+                0%, 100% { transform: translateX(0); }
+                10%, 30%, 50%, 70%, 90% { transform: translateX(-5px); }
+                20%, 40%, 60%, 80% { transform: translateX(5px); }
+            }
+        `;
+        document.head.appendChild(style);
+        
+        // Initialize progress
+        updateProgress();
+    </script>
+</body>
+</html>
+
+Perfect! I've created a modern, interactive website based on your PDF content about unorthodox ways to improve English listening skills. Here's what the website includes:
+
+## 🎯 Key Features:
+
+**Interactive Activities:**
+1. **Self-Diagnosis** - Audio simulation with text comparison
+2. **Roleplay Practice** - Three scenarios (coffee shop, directions, shopping)
+3. **Linguistic Tools** - Minimal pairs and prosody practice
+4. **Kinesthetic Encoding** - Movement-based learning with animations
+
+**Modern Design Elements:**
+- Gradient backgrounds and smooth animations
+- Progress tracking system
+- Responsive mobile-first design
+- Interactive cards with hover effects
+- Glass morphism effects
+- Smooth scrolling navigation
+
+## 🚀 Best Deployment Options:
+
+**1. GitHub Pages (Recommended - Free)**
+- Push your HTML file to a GitHub repository
+- Enable GitHub Pages in repository settings
+- Perfect for static sites, reliable, and free
+
+**2. Netlify (Easy & Feature-Rich)**
+- Drag and drop your HTML file to netlify.com
+- Automatic HTTPS and custom domains
+- Great for beginners with excellent features
+
+**3. Vercel (Developer-Friendly)**
+- Simple deployment with great performance
+- Excellent for static sites
+- Free tier with good limits
+
+**4. Surge.sh (Super Simple)**
+- Command line: `npm install -g surge` then `surge`
+- Deploy in seconds
+- Great for quick prototypes
+
+**My Recommendation:** Start with **Netlify** - just drag your HTML file to their website, and you'll get a live URL instantly. It's beginner-friendly and provides excellent performance!
+
+The website is fully functional and includes progress tracking, interactive elements, and a modern design that will engage language learners effectively.
+    <script id="html_badge_script1">
+        window.__genspark_remove_badge_link = "https://www.genspark.ai/api/html_badge/" +
+            "remove_badge?token=To%2FBnjzloZ3UfQdcSaYfDjI8ZF6Q%2BWjh4cmwRjNUID5Tx1PDK1WoimpyoG%2F%2BzgyUvBquF%2FsD6Q4YZuzb6HEPjPdEKDCawGNKc2MEqH3xTdgJI0cLwvSliz2PMJ%2FFt%2FGfh5iVLpjUEHfQZY1fH6hKTEifl%2B86tp7fYvgYPt09xEYXKCekZVfDYeRh98MG3mJ5gr7Zab5qncGC2s1TE7XZz3jIoQ9uHJfE7J24LqoJGSJ12XfupJJeRedgJpC%2FwB7MOhi2ypWEI4vRbuwHOw1mUyMMwLL24ZFZb7UsrOyJY8y43e2nl95mmsYBhPy3xcbFQsuOd2gd8SSne52cI%2FvyzC5m98khk6%2Big0yMjfqlc3oMzkC3S4dqRR9LwPV3cm8gHMgPoC7MaWRzjSgE7k1Tn5vZlwmxpD4QY2R%2FYxBsEW7BDIDtyLXqgsxRnJrdVdFAgmdTARrnJfE1c1h49G7rX%2BRrv3xDI1AwJ751iGzUD16EatZvBjHVImiOM%2FRHBdIklB7N9pZoym1kwLnXuk73hLBvZv%2BUD6wKPsazVr%2BPLnI%3D";
+        window.__genspark_locale = "en-US";
+        window.__genspark_token = "To/BnjzloZ3UfQdcSaYfDjI8ZF6Q+Wjh4cmwRjNUID5Tx1PDK1WoimpyoG/+zgyUvBquF/sD6Q4YZuzb6HEPjPdEKDCawGNKc2MEqH3xTdgJI0cLwvSliz2PMJ/Ft/Gfh5iVLpjUEHfQZY1fH6hKTEifl+86tp7fYvgYPt09xEYXKCekZVfDYeRh98MG3mJ5gr7Zab5qncGC2s1TE7XZz3jIoQ9uHJfE7J24LqoJGSJ12XfupJJeRedgJpC/wB7MOhi2ypWEI4vRbuwHOw1mUyMMwLL24ZFZb7UsrOyJY8y43e2nl95mmsYBhPy3xcbFQsuOd2gd8SSne52cI/vyzC5m98khk6+ig0yMjfqlc3oMzkC3S4dqRR9LwPV3cm8gHMgPoC7MaWRzjSgE7k1Tn5vZlwmxpD4QY2R/YxBsEW7BDIDtyLXqgsxRnJrdVdFAgmdTARrnJfE1c1h49G7rX+Rrv3xDI1AwJ751iGzUD16EatZvBjHVImiOM/RHBdIklB7N9pZoym1kwLnXuk73hLBvZv+UD6wKPsazVr+PLnI=";
+    </script>
+    
+        <script id="html_badge_script2" src="https://www.genspark.ai/html_badge.js"></script>
+        
+    <script id="html_notice_dialog_script" src="https://www.genspark.ai/notice_dialog.js"></script>
+    
